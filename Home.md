@@ -67,6 +67,8 @@ Every curently supported feature has a corresponding command line argument:
 ! Note that any features that normally loop back to the main menu will have that functionality disabled
 and will exit out of Ktool after executing.
 
+Help on command line arguments can always be accessed by using the `-help` argument.
+
 ---
 
 ## Ksorter integration
