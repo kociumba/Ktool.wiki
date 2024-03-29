@@ -9,6 +9,8 @@
   * [Bug reports and contributing](#bug-reports-and-contributing)
 <!-- TOC -->
 
+---
+
 ## Setup
 
 To use the latest version:
@@ -29,10 +31,27 @@ On Linux, you can use: `export PATH=$PATH:/path/to/ktool`.
 ### *Possible not recommended way of using ktool !* 
 
 Since Go has an extremely fast compiler, you can use Ktool without building it by using the `go run` command every time you want to open Ktool.
+
+---
+
 ## Usage
 
-// TODO document what each function does
+To use Ktool, just run it with the path to the `ktool` binary. This will open a new terminal window with the Ktool interface.
 
+From there navigate using the arrow keys, space and enter to select the options as desired.
+
+Features available are:
+* sys info - displays basic system info (this is going to be rewritten or removed in the future) 
+* notes - allows for writing, reading and deleting basic notes system-wide
+* currency convert - converts between any 2 currencies using real time exchange rates
+* list from directory - this is just `ls` but it requires you to specify the directory you want to list from
+* open Ksorter - this is the [Ksorter](https://github.com/kociumba/ksorter) integration, more on that in [Ksorter integration](#ksorter-integration)
+* funny - pull a random dad joke from [icanhazdadjoke.com](https://icanhazdadjoke.com/) and displays it
+* pricer - this is basically the same thing as [Pricer](https://github.com/kociumba/gabagool) just rewritten in go
+* fibonacci - calculates the fibonacci sequence up to the specified number
+* time zone converter - *not finished*
+
+---
 
 ## Ksorter integration
 
@@ -48,6 +67,8 @@ Short overview of Ksorter:
 Ksorter lives in a separate repository and gets downloaded automatically.
 
 This means that Ktool always uses the newest version of Ksorter.
+
+---
 
 ## Bug reports and contributing
 
