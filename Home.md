@@ -5,6 +5,7 @@
   * [Setup](#setup)
     * [*Possible not recommended way of using ktool !*](#possible-not-recommended-way-of-using-ktool--)
   * [Usage](#usage)
+    * [Support for command line arguments](#support-for-command-line-arguments)
   * [Ksorter integration](#ksorter-integration)
   * [Bug reports and contributing](#bug-reports-and-contributing)
 <!-- TOC -->
@@ -50,6 +51,21 @@ Features available are:
 * pricer - this is basically the same thing as [Pricer](https://github.com/kociumba/gabagool) just rewritten in go
 * fibonacci - calculates the fibonacci sequence up to the specified number
 * time zone converter - *not finished*
+
+### Support for command line arguments
+
+Every curently supported feature has a corresponding command line argument:
+
+* `-notes`
+* `-currency` or `-currencyconvert`
+* `-ls` or `-listfromdirectory`
+* `-ksorter`
+* `-funny`
+* `-pricer`
+* `-fibonacci`
+
+! Note that any features that normally loop back to the main menu will have that functionality disabled
+and will exit out of Ktool after executing.
 
 ---
 
