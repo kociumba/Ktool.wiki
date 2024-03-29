@@ -41,7 +41,7 @@ To use Ktool, just run it with the path to the `ktool` binary. This will open a 
 From there navigate using the arrow keys, space and enter to select the options as desired.
 
 Features available are:
-* sys info - displays basic system info (this is going to be rewritten or removed in the future) 
+* sys info - disabled for now until i find a better way to do this
 * notes - allows for writing, reading and deleting basic notes system-wide
 * currency convert - converts between any 2 currencies using real time exchange rates
 * list from directory - this is just `ls` but it requires you to specify the directory you want to list from
