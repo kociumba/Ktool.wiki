@@ -90,6 +90,6 @@ This means that Ktool always uses the newest version of Ksorter.
 
 If you find a bug, please report it in the [issue tracker](https://github.com/kociumba/ktool/issues) using the bug report template.
 
-To contribute, check out the look in [issues](https://github.com/kociumba/ktool/issues) and look for ones marked as `good first issue` or `enhancement`.
+To contribute, check out the look in [issue tracker](https://github.com/kociumba/ktool/issues) and look for ones marked as `good first issue` or `enhancement`.
 
 Or alternatively, you can open a [pull request](https://github.com/kociumba/ktool/pulls) and mark it accordingly with tags.
