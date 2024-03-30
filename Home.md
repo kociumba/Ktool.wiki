@@ -42,10 +42,11 @@ To use Ktool, just run it with the path to the `ktool` binary. This will open a 
 From there navigate using the arrow keys, space and enter to select the options as desired.
 
 Features available are:
-* sys info - disabled for now until i find a better way to do this
+* sys info - disabled for now until I find a better way to do this
 * notes - allows for writing, reading and deleting basic notes system-wide
 * currency convert - converts between any 2 currencies using real time exchange rates
 * list from directory - this is just `ls` but it requires you to specify the directory you want to list from
+* open Kserver - open a basic file server pointing to a specified directory with an option to forward it through ngrok
 * open Ksorter - this is the [Ksorter](https://github.com/kociumba/ksorter) integration, more on that in [Ksorter integration](#ksorter-integration)
 * funny - pull a random dad joke from [icanhazdadjoke.com](https://icanhazdadjoke.com/) and displays it
 * pricer - this is basically the same thing as [Pricer](https://github.com/kociumba/gabagool) just rewritten in go
@@ -54,12 +55,13 @@ Features available are:
 
 ### Support for command line arguments
 
-Every curently supported feature has a corresponding command line argument:
+Every currently supported feature has a corresponding command line argument:
 
 * `-notes`
 * `-currency` or `-currencyconvert`
 * `-ls` or `-listfromdirectory`
 * `-ksorter`
+* `-kserver`
 * `-funny`
 * `-pricer`
 * `-fibonacci`
