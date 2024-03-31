@@ -2,22 +2,26 @@
 
 <!-- TOC -->
 * [Welcome to the Ktool wiki](#welcome-to-the-ktool-wiki)
-  * [Setup](#setup)
-    * [Using the scoop install script (recommended)](#using-the-scoop-install-script-recommended)
-    * [Manual installation (most stable and predictable)](#manual-installation-most-stable-and-predictable)
-    * [Using the powershell installer (least stable, not recommended)](#using-the-powershell-installer-least-stable-not-recommended)
-    * [Using `go run` (not recommended, worst performance)](#using-go-run-not-recommended-worst-performance)
-  * [Usage](#usage)
-    * [Support for command line arguments](#support-for-command-line-arguments)
-  * [Ksorter integration](#ksorter-integration)
-  * [Bug reports and contributing](#bug-reports-and-contributing)
+* [Setup](#setup)
+  * [Using the scoop install script (recommended)](#using-the-scoop-install-script-recommended)
+  * [Manual installation (most stable and predictable)](#manual-installation-most-stable-and-predictable)
+  * [Using the powershell installer (least stable, not recommended)](#using-the-powershell-installer-least-stable-not-recommended)
+  * [Using `go run` (not recommended, worst performance)](#using-go-run-not-recommended-worst-performance)
+* [Usage](#usage)
+  * [Support for command line arguments](#support-for-command-line-arguments)
+* [Ksorter integration](#ksorter-integration)
+* [Bug reports and contributing](#bug-reports-and-contributing)
 <!-- TOC -->
+
+This is where you can find any information about installing Ktool or using it.
+If you still have questions after reading this pleas feel free to reach out to me on Discord `kociumba`
+or on the [ktool issue tracker](https://github.com/kociumba/ktool/issues).
 
 ---
 
-## Setup
+# Setup
 
-### Using the scoop install script (recommended)
+## Using the scoop install script (recommended)
 
 A script to install Ktool through [scoop](https://scoop.sh/) is also provided to utilize it follow these steps:
 
@@ -31,7 +35,7 @@ A script to install Ktool through [scoop](https://scoop.sh/) is also provided to
 
 - you can test the installation by running `ktool -help`
 
-### Manual installation (most stable and predictable)
+## Manual installation (most stable and predictable)
 
 To compile the latest version:
 
@@ -48,7 +52,7 @@ On Windows, the easiest way to do this is to use PowerShell running as admin and
 
 On Linux, you can use: `export PATH=$PATH:/path/to/ktool`.
 
-### Using the powershell installer (least stable, not recommended)
+## Using the powershell installer (least stable, not recommended)
 
 The only prerequisite is to have Go and PowerShell installed.
 
@@ -60,7 +64,7 @@ After installing, restart your terminal for the env changes to take effect,
 to make sure everything worked try running `ktool -help` if `ktool` isn't recognized
 as a command please try [manual installation](#manual-installation)
 
-### Using `go run` (not recommended, worst performance)
+## Using `go run` (not recommended, worst performance)
 
 Since Go has an extremely fast compiler, you can use Ktool without building it by using the `go run` command every time you want to open Ktool
 this will be slower than having a precompiled binary and will leave debugging strings and artifacts in the Ktool you will be using.
@@ -68,7 +72,7 @@ this will be slower than having a precompiled binary and will leave debugging st
 
 ---
 
-## Usage
+# Usage
 
 To use Ktool, just run it with the path to the `ktool` binary. This will open a new terminal window with the Ktool interface.
 
@@ -86,7 +90,7 @@ Features available are:
 * fibonacci - calculates the fibonacci sequence up to the specified number
 * time zone converter - *not finished*
 
-### Support for command line arguments
+## Support for command line arguments
 
 Every currently supported feature has a corresponding command line argument:
 
@@ -106,7 +110,7 @@ Help on command line arguments can always be accessed by using the `-help` argum
 
 ---
 
-## Ksorter integration
+# Ksorter integration
 
 [Ksorter](https://github.com/kociumba/ksorter) which is my powershell file sorting utility is integrated with Ktool.
 
@@ -123,7 +127,7 @@ This means that Ktool always uses the newest version of Ksorter.
 
 ---
 
-## Bug reports and contributing
+# Bug reports and contributing
 
 If you find a bug, please report it in the [issue tracker](https://github.com/kociumba/ktool/issues) using the bug report template.
 
