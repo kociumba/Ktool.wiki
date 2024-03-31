@@ -14,7 +14,7 @@
 <!-- TOC -->
 
 This is where you can find any information about installing Ktool or using it.
-If you still have questions after reading this pleas feel free to reach out to me on Discord `kociumba`
+If you still have questions after reading this please feel free to reach out to me on Discord `kociumba`
 or on the [ktool issue tracker](https://github.com/kociumba/ktool/issues).
 
 ---
