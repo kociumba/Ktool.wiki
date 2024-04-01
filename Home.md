@@ -6,7 +6,7 @@
   * [Using the scoop install script (recommended)](#using-the-scoop-install-script-recommended)
   * [Manual installation (most stable and predictable)](#manual-installation-most-stable-and-predictable)
   * [Using the powershell installer (least stable, not recommended)](#using-the-powershell-installer-least-stable-not-recommended)
-  * [Using `go run` (not recommended, worst performance)](#using-go-run-not-recommended-worst-performance)
+  * [Using `go run` (the same as compiling yourself but slower)](#using-go-run-the-same-as-compiling-yourself-but-slower)
 * [Usage](#usage)
   * [Support for command line arguments](#support-for-command-line-arguments)
 * [Ksorter integration](#ksorter-integration)
@@ -41,8 +41,9 @@ To compile the latest version:
 
 - Clone the latest release from the [main](https://github.com/kociumba/ktool/tree/main) branch.
 
-- Make sure you have the latest version of Go installed from the [Go website](https://golang.org/dl/).
+- Make sure you have the latest version of Go installed from the [Go website](https://golang.org/dl/) and a C compiler like `gcc`.
   - Note that using historical builds with installers for Windows from releases is not recommended as they will most likely contain bugs that are fixed in the newest versions.
+  - Note nr. 2 since version `0.0.0.1` of Ktool a C compiler is required to compile the binary.
 
 - After that, get all the dependencies with `go get -d ./...` and build the binary with `go build -ldflags "-s -w"`.
 
@@ -54,7 +55,7 @@ On Linux, you can use: `export PATH=$PATH:/path/to/ktool`.
 
 ## Using the powershell installer (least stable, not recommended)
 
-The only prerequisite is to have Go and PowerShell installed.
+The only prerequisite is to have Go, PowerShell and a C compiler like `gcc` installed.
 
 To use it clone the repository and open the `Installer.ps1` script
 
@@ -64,11 +65,12 @@ After installing, restart your terminal for the env changes to take effect,
 to make sure everything worked try running `ktool -help` if `ktool` isn't recognized
 as a command please try [manual installation](#manual-installation)
 
-## Using `go run` (not recommended, worst performance)
+## Using `go run` (the same as compiling yourself but slower)
 
 Since Go has an extremely fast compiler, you can use Ktool without building it by using the `go run` command every time you want to open Ktool
 this will be slower than having a precompiled binary and will leave debugging strings and artifacts in the Ktool you will be using.
 
+WARNING: Since version `0.0.0.1` Ktool requires a C compiler to compile the binary. This mean using it via `go run` is going to be even slower.
 
 ---
 
