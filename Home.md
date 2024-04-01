@@ -27,7 +27,7 @@ A script to install Ktool through [scoop](https://scoop.sh/) is also provided to
 
 - make sure you have scoop installed by following the instructions on the [scoop website](https://scoop.sh/)
 
-- download only the installer script from [here](https://raw.githubusercontent.com/kociumba/ktool/main/ktool.json)
+- download only the installer script from [here](https://github.com/kociumba/ktool/blob/main/ktool.json)
 
 - open powershell and navigate to the directory where the script is downloaded
 
