@@ -23,15 +23,12 @@ or on the [ktool issue tracker](https://github.com/kociumba/ktool/issues).
 
 ## Using the scoop install script (recommended)
 
-A script to install Ktool through [scoop](https://scoop.sh/) is also provided to utilize it follow these steps:
+A script to install Ktool through [scoop](https://scoop.sh/) is provided, to utilize it follow these steps:
 
 - make sure you have scoop installed by following the instructions on the [scoop website](https://scoop.sh/)
 
-- download only the installer script from [here](https://github.com/kociumba/ktool/blob/main/ktool.json)
-
-- open powershell and navigate to the directory where the script is downloaded
-
-- run `scoop install .\ktool.json` (this is required as I haven't published the script to the official scoop bucket yet)
+- run `scoop install https://raw.githubusercontent.com/kociumba/ktool/main/ktool.json` (this is required as I haven't published the script to the official scoop bucket yet)
+  - to update ktool, you will need to reinstall it using `scoop uininstall ktool` and then `scoop install https://raw.githubusercontent.com/kociumba/ktool/main/ktool.json`, this is required as I have not set up any automatic version tracking so far.
 
 - you can test the installation by running `ktool -help`
 
@@ -41,9 +38,9 @@ To compile the latest version:
 
 - Clone the latest release from the [main](https://github.com/kociumba/ktool/tree/main) branch.
 
-- Make sure you have the latest version of Go installed from the [Go website](https://golang.org/dl/) and a C compiler like `gcc`.
+- Make sure you have the latest version of Go installed from the [Go website](https://golang.org/dl/).
   - Note that using historical builds with installers for Windows from releases is not recommended as they will most likely contain bugs that are fixed in the newest versions.
-  - Note nr. 2 since version `0.0.0.1` of Ktool a C compiler is required to compile the binary.
+  - You will also need a C compiler like `gcc` from `msys2` or `cygwin` the easiest way to achieve that is to do `scoop install gcc` installed.
 
 - After that, get all the dependencies with `go get -d ./...` and build the binary with `go build -ldflags "-s -w"`.
 
