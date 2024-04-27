@@ -4,9 +4,9 @@
 * [Welcome to the Ktool wiki](#welcome-to-the-ktool-wiki)
 * [Setup](#setup)
   * [Using the scoop install script (recommended)](#using-the-scoop-install-script-recommended)
-  * [Manual installation (most stable and predictable)](#manual-installation-most-stable-and-predictable)
-  * [Using the powershell installer (least stable, not recommended)](#using-the-powershell-installer-least-stable-not-recommended)
-  * [Using `go run` (the same as compiling yourself but slower)](#using-go-run-the-same-as-compiling-yourself-but-slower)
+  * [Manual installation](#manual-installation)
+  * [Using the powershell installer](#using-the-powershell-installer-least-stable-not-recommended)
+  * [Using `go run`](#using-go-run-)
 * [Usage](#usage)
   * [Support for command line arguments](#support-for-command-line-arguments)
 * [Ksorter integration](#ksorter-integration)
@@ -32,7 +32,7 @@ A script to install Ktool through [scoop](https://scoop.sh/) is provided, to uti
 
 - you can test the installation by running `ktool -help`
 
-## Manual installation (most stable and predictable)
+## Manual installation
 
 To compile the latest version:
 
@@ -52,6 +52,11 @@ On Linux, you can use: `export PATH=$PATH:/path/to/ktool`.
 
 ## Using the powershell installer (least stable, not recommended)
 
+> [!CAUTION]
+> This custom powershell installer is kept only for the sake of completeness.
+> I made it before I knew how to write scoop manifests, and it's not recommended to use it
+> as scoop is just way more reliable and offers an actual way to uninstall Ktool.
+
 The only prerequisite is to have Go, PowerShell and a C compiler like `gcc` installed.
 
 To use it clone the repository and open the `Installer.ps1` script
@@ -62,12 +67,16 @@ After installing, restart your terminal for the env changes to take effect,
 to make sure everything worked try running `ktool -help` if `ktool` isn't recognized
 as a command please try [manual installation](#manual-installation)
 
-## Using `go run` (the same as compiling yourself but slower)
+## Using `go run` 
+
+> [!WARNING]
+> This is the *developer* way of running it and is not recommended for normal users.
 
 Since Go has an extremely fast compiler, you can use Ktool without building it by using the `go run` command every time you want to open Ktool
 this will be slower than having a precompiled binary and will leave debugging strings and artifacts in the Ktool you will be using.
 
-WARNING: Since version `0.0.0.1` Ktool requires a C compiler to compile the binary. This mean using it via `go run` is going to be even slower.
+> [!INFO]
+> Since version `0.0.0.1` Ktool requires a C compiler to compile the binary.
 
 ---
 
@@ -76,6 +85,10 @@ WARNING: Since version `0.0.0.1` Ktool requires a C compiler to compile the bina
 To use Ktool, just run it with the path to the `ktool` binary. This will open a new terminal window with the Ktool interface.
 
 From there navigate using the arrow keys, space and enter to select the options as desired.
+
+> [!WARNING]
+> As stated in the README this tool is due for a rewrite in the future.
+> This will most likely introduce breaking feature changes.
 
 Features available are:
 * sys info - disabled for now until I find a better way to do this
@@ -102,8 +115,9 @@ Every currently supported feature has a corresponding command line argument:
 * `-pricer`
 * `-fibonacci`
 
-! Note that any features that normally loop back to the main menu will have that functionality disabled
-and will exit out of Ktool after executing.
+> [!NOTE]
+> Note that any features that normally loop back to the main menu will have that functionality disabled
+> and will exit out of Ktool after executing.
 
 Help on command line arguments can always be accessed by using the `-help` argument.
 
@@ -120,9 +134,11 @@ Short overview of Ksorter:
 - then all the files get sorted into corresponding folders based on their extension
 - additionally any `.jfif` files can be optionally renamed to `.jpeg` as those extensions are identical in functionality
 
-Ksorter lives in a separate repository and gets downloaded automatically.
-
-This means that Ktool always uses the newest version of Ksorter.
+> [!WARNING]
+> Ksorter lives in a separate repository and gets downloaded automatically.
+> This means that Ktool always uses the newest version of Ksorter.
+> 
+> This behavior might sometimes flag the program as a virus.
 
 ---
 
