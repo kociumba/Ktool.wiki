@@ -75,7 +75,7 @@ as a command please try [manual installation](#manual-installation)
 Since Go has an extremely fast compiler, you can use Ktool without building it by using the `go run` command every time you want to open Ktool
 this will be slower than having a precompiled binary and will leave debugging strings and artifacts in the Ktool you will be using.
 
-> [!INFO]
+> [!NOTE]
 > Since version `0.0.0.1` Ktool requires a C compiler to compile the binary.
 
 ---
