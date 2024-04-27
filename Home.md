@@ -5,7 +5,7 @@
 * [Setup](#setup)
   * [Using the scoop install script (recommended)](#using-the-scoop-install-script-recommended)
   * [Manual installation](#manual-installation)
-  * [Using the powershell installer](#using-the-powershell-installer-least-stable-not-recommended)
+  * [Using the powershell installer](#using-the-powershell-installer)
   * [Using `go run`](#using-go-run-)
 * [Usage](#usage)
   * [Support for command line arguments](#support-for-command-line-arguments)
@@ -50,7 +50,7 @@ On Windows, the easiest way to do this is to use PowerShell running as admin and
 
 On Linux, you can use: `export PATH=$PATH:/path/to/ktool`.
 
-## Using the powershell installer (least stable, not recommended)
+## Using the powershell installer
 
 > [!CAUTION]
 > This custom powershell installer is kept only for the sake of completeness.
